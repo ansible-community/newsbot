@@ -58,6 +58,12 @@ Welcome to [The Bullhorn](https://forum.ansible.com/c/news/bullhorn/17), our new
 
 Use the Ansible Forum to see [other events](https://forum.ansible.com/c/events/8) and [releases](https://forum.ansible.com/c/news/releases/18).
 
+Choose your calendar to subscribe and receive updates:
+
+[Apple Calendar / Outlook](webcal://forum.ansible.com/discourse-post-event/events.ics) | [Google Calendar](https://calendar.google.com/calendar/r?cid=https%3A%2F%2Fforum.ansible.com%2Fdiscourse-post-event%2Fevents.ics) | [Luma.com](https://luma.com/ansible-community?utm_source=bullhorn) | [Outlook.com](https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fforum.ansible.com%2Fdiscourse-post-event%2Fevents.ics&name=Ansible%20Events)
+
+For other calendar apps, add this feed by URL: `https://forum.ansible.com/discourse-post-event/events.ics`
+
 ## Join the Ansible community
 
 Looking for ways to get involved? See [how can I help](https://docs.ansible.com/ansible/devel/community/how_can_I_help.html#how-can-i-help) for some ideas!
